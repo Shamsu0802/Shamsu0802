@@ -19,7 +19,7 @@ HSC: 93% | SSLC: 93%
 
 **Backend & Web:** Flask, FastAPI, REST APIs, HTML, CSS, Backend Development
 
-**AI/ML:** Scikit-learn, TensorFlow, Pandas, LangChain, Hugging Face, OpenVINO, MediaPipe, Whisper
+**AI/ML:** transformer, RAG, GenAI, Deep Learning, NLP, LLaMA, LLM
 
 **Computer Science:** Data Structures & Algorithms, Object-Oriented Programming, DBMS, System Design
 
@@ -72,7 +72,7 @@ I am currently exploring Generative AI with a strong interest in understanding w
 - 2nd Place — TechFusion, Inter-College Technical Competition
 - 1st Place — BizCity Innovation Challenge
 - Finalist — 36-hour National Hackathon at PEC
-- NPTEL Elite Certification — Joy of Computing Using Python
+- NPTEL Elite Certification — The Joy of Computing Using Python
 - NPTEL Elite Certification — Database Management Systems
 
 ## Career Interests
